@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import axios from "axios";
 
 const METHODS = ["GET","POST","PUT","DELETE"];
-const METHOD_COLOR = { GET: "tag-teal", POST: "tag-purple", PUT: "tag-pink", DELETE: "tag-pink" };
+
 
 function ApiTester() {
   const [method, setMethod] = useState("GET");
